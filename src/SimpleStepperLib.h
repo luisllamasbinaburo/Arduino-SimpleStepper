@@ -25,7 +25,7 @@ public:
 		OnePhase,
 		TwoPhases,
 	}  SecuenceType;
-	
+
 	SimpleStepper(uint8_t pin1, uint8_t pin2, uint8_t pin3, uint8_t pin4);
 	SimpleStepper(SecuenceType secuence, uint8_t pin1, uint8_t pin2, uint8_t pin3, uint8_t pin4);
 

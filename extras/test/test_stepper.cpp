@@ -50,7 +50,19 @@ int main()
         SimpleStepper second(24, 25, 26, 27);
         first.CW(); first.CW(); second.CCW();
         require(FakeArduino::mask(20) == half[2] && FakeArduino::mask(24) == half[7], "Motor states are not independent");
-        std::cout << "Passed all phase tables, wraps, initial directions, poisoned storage, and independent motors.\n";
+        alignas(SimpleStepper) unsigned char storage[sizeof(SimpleStepper)];
+        SimpleStepper* source = new (storage) SimpleStepper(8, 9, 10, 11);
+        source->CW();
+        SimpleStepper copied = *source;
+        SimpleStepper assigned(SimpleStepper::OnePhase, 12, 13, 14, 15);
+        assigned = *source;
+        source->~SimpleStepper();
+        std::memset(storage, 0, sizeof(storage));
+        copied.CW();
+        require(FakeArduino::mask(8) == half[2], "Copy depends on destroyed source storage");
+        assigned.CCW();
+        require(FakeArduino::mask(8) == half[0], "Assignment depends on source storage or copy state");
+        std::cout << "Passed phase tables, wraps, initial directions, poisoned storage, independent motors, and copied object lifetimes.\n";
     }
     catch (const std::exception& error)
     {

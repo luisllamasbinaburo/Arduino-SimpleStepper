@@ -9,6 +9,12 @@ Unless required by applicable law or agreed to in writing, software distributed 
 
 #include "SimpleStepperLib.h"
 
+// Shared immutable phase tables also keep copied instances independent of
+// the lifetime of the object from which they were copied.
+const uint8_t SimpleStepper::onePhaseSecuence[4] = {0x8, 0x4, 0x2, 0x1};
+const uint8_t SimpleStepper::twoPhaseSecuence[4] = {0x9, 0xc, 0x6, 0x3};
+const uint8_t SimpleStepper::halfStepSecuence[8] = {0x8, 0xc, 0x4, 0x6, 0x2, 0x3, 0x1, 0x9};
+
 SimpleStepper::SimpleStepper(uint8_t pin1, uint8_t pin2, uint8_t pin3, uint8_t pin4)
 	: SimpleStepper(SimpleStepper::HalfStep, pin1, pin2, pin3, pin4)
 {

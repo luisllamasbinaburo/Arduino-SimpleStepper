@@ -12,7 +12,7 @@ SimpleStepper handles the coil sequence while your sketch decides when to step, 
 - **One call, one step:** `CW()` and `CCW()` update the four output pins immediately.
 - **Three sequences:** `HalfStep` (default), `OnePhase`, and `TwoPhases`.
 - **Your timing:** use a delay for a first experiment or `micros()` for cooperative timing.
-- **Independent motors:** each instance stores its own phase index and pins.
+- **Independent motors:** each instance stores its own phase index and pins; immutable phase tables are shared.
 
 ## Contents
 
@@ -127,7 +127,7 @@ cmake --build build-test --config Release
 ctest --test-dir build-test -C Release --output-on-failure
 ~~~
 
-They check all three phase tables in both directions, wrapping, direction reversal, poisoned automatic storage, output pin modes, and independent motors. The visual generator uses the same GPIO layer; see [tools/simulator](tools/simulator/README.md).
+They check all three phase tables in both directions, wrapping, direction reversal, poisoned automatic storage, output pin modes, independent motors, and copies whose source object has been destroyed. The visual generator uses the same GPIO layer; see [tools/simulator](tools/simulator/README.md).
 
 To compile a sketch with Arduino CLI:
 

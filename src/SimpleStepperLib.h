@@ -25,7 +25,7 @@ public:
 		OnePhase,
 		TwoPhases,
 	}  SecuenceType;
-	
+
 	SimpleStepper(uint8_t pin1, uint8_t pin2, uint8_t pin3, uint8_t pin4);
 	SimpleStepper(SecuenceType secuence, uint8_t pin1, uint8_t pin2, uint8_t pin3, uint8_t pin4);
 
@@ -38,10 +38,10 @@ public:
 	void CCW();
 
 private:
-	uint16_t onePhaseSecuence[4] = { B1000, B0100, B0010, B0001 };
-	uint16_t twoPhaseSecuence[4] = { B1001, B1100, B0110, B0011 };
-	uint16_t halfStepSecuence[8] = { B1000, B1100, B0100, B0110, B0010, B0011, B0001, B1001 };
-	uint16_t* secuence;
+	static const uint8_t onePhaseSecuence[4];
+	static const uint8_t twoPhaseSecuence[4];
+	static const uint8_t halfStepSecuence[8];
+	const uint8_t* secuence;
 
 	uint8_t stepCount;
 	uint8_t stepIndex;

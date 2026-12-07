@@ -2,7 +2,7 @@
 
 Advance a four-input stepper driver by one step, with half-step and two full-step sequences.
 
-![Output phases captured from SimpleStepper](docs/images/sequences.svg)
+![SimpleStepper — an Arduino library by Luis Llamas](docs/images/cover.svg)
 
 [![CI](https://github.com/luisllamasbinaburo/Arduino-SimpleStepper/actions/workflows/ci.yml/badge.svg)](https://github.com/luisllamasbinaburo/Arduino-SimpleStepper/actions/workflows/ci.yml)
 [![License: Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
@@ -70,6 +70,8 @@ lib_deps = https://github.com/luisllamasbinaburo/Arduino-SimpleStepper.git
 Include `SimpleStepperLib.h`. No additional library dependencies are required.
 
 ## Sequences
+
+![Output phases captured from SimpleStepper](docs/images/sequences.svg)
 
 | Mode | Phases in one electrical cycle | Active coils |
 | --- | --- | --- |

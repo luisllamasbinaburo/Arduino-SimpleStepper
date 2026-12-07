@@ -15,6 +15,7 @@ SimpleStepper::SimpleStepper(uint8_t pin1, uint8_t pin2, uint8_t pin3, uint8_t p
 }
 
 SimpleStepper::SimpleStepper(SecuenceType secuenceType, uint8_t pin1, uint8_t pin2, uint8_t pin3, uint8_t pin4)
+	: stepIndex(0)
 {
 	if (secuenceType == SimpleStepper::OnePhase)
 	{

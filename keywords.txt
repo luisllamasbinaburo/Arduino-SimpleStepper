@@ -6,6 +6,7 @@
 # Datatypes (KEYWORD1)
 #######################################
 SimpleStepper	KEYWORD1
+SecuenceType	KEYWORD1
 
 #######################################
 # Methods and Functions (KEYWORD2)
@@ -20,3 +21,6 @@ CCW	KEYWORD2
 #######################################
 # Constants (LITERAL1)
 #######################################
+HalfStep	LITERAL1
+OnePhase	LITERAL1
+TwoPhases	LITERAL1

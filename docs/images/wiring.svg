@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="470" viewBox="0 0 1040 470" role="img" aria-labelledby="title desc">
+<title id="title">Arduino Uno to ULN2003 and 28BYJ-48 wiring</title><desc id="desc">D8 through D11 connect to IN1 through IN4. A separate rated 5 volt motor supply powers ULN2003 V plus. Arduino, driver, and supply share ground. The five-wire motor connector plugs into the driver.</desc>
+<rect width="1040" height="470" rx="24" fill="#101b2c"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#f0f5ff">
+<text x="40" y="52" font-size="25" font-weight="700">28BYJ-48 + ULN2003</text><text x="40" y="82" font-size="15" fill="#b5c5dc">Example wiring for a 5 V rated motor</text>
+<rect x="40" y="135" width="240" height="240" rx="16" fill="#1b2b42"/><text x="62" y="172" font-size="22">Arduino Uno</text>
+<rect x="405" y="135" width="260" height="240" rx="16" fill="#1b2b42"/><text x="427" y="172" font-size="22">ULN2003 driver</text>
+<rect x="800" y="185" width="200" height="145" rx="16" fill="#1b2b42"/><text x="824" y="227" font-size="22">28BYJ-48</text><text x="824" y="258" font-size="15" fill="#b5c5dc">5 V motor</text><text x="824" y="287" font-size="14" fill="#b5c5dc">Five-wire plug</text>
+<g font-size="15" fill="#dbe6f5"><text x="220" y="215">D8</text><text x="220" y="250">D9</text><text x="212" y="285">D10</text><text x="212" y="320">D11</text><text x="424" y="215">IN1</text><text x="424" y="250">IN2</text><text x="424" y="285">IN3</text><text x="424" y="320">IN4</text></g>
+<g stroke="#56d8cc" stroke-width="3" fill="none"><path d="M260 210H405"/><path d="M260 245H405"/><path d="M260 280H405"/><path d="M260 315H405"/><path d="M665 265H800"/></g><text x="686" y="250" font-size="13" fill="#b5c5dc">Motor plug</text>
+<path d="M625 135V106H800" stroke="#f4b76b" stroke-width="3" fill="none"/><text x="660" y="95" font-size="14" fill="#f4b76b">+5 V motor supply</text><text x="598" y="192" font-size="14" fill="#f4b76b">V+</text>
+<path d="M160 375V410H760M535 375V410" stroke="#aab8cf" stroke-width="3" fill="none"/><text x="80" y="355" font-size="14">GND</text><text x="478" y="355" font-size="14">GND</text><text x="670" y="435" font-size="14" fill="#b5c5dc">Common ground / supply negative</text>
+</g></svg>

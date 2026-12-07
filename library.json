@@ -1,0 +1,12 @@
+{
+  "name": "SimpleStepper",
+  "version": "1.0.1",
+  "description": "Single-step coil sequencing for four-input stepper drivers, with half-step and full-step modes.",
+  "keywords": ["stepper", "motor", "ULN2003"],
+  "authors": [{"name": "Luis Llamas", "url": "https://www.luisllamas.es"}],
+  "repository": {"type": "git", "url": "https://github.com/luisllamasbinaburo/Arduino-SimpleStepper.git"},
+  "license": "Apache-2.0",
+  "frameworks": "arduino",
+  "platforms": "*",
+  "headers": "SimpleStepperLib.h"
+}

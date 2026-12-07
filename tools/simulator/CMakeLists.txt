@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.16)
+project(SimpleStepperVisuals LANGUAGES CXX)
+add_executable(stepper_visuals main.cpp ../../src/SimpleStepperLib.cpp)
+target_include_directories(stepper_visuals PRIVATE ../../extras/test ../../src)
+target_compile_definitions(stepper_visuals PRIVATE ARDUINO=10819)
+target_compile_features(stepper_visuals PRIVATE cxx_std_11)
